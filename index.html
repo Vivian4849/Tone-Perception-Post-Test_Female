@@ -44,8 +44,12 @@
         <input id="nameInput" name="studentName" type="text" autocomplete="name" required placeholder="Family name + given name" />
       </div>
       <div class="field">
-        <label for="majorInput">Major <span class="req">*</span></label>
-        <input id="majorInput" name="major" type="text" autocomplete="off" required placeholder="e.g. Teaching Chinese as a Foreign Language" />
+        <label for="majorInput">Group 组别 <span class="req">*</span></label>
+        <select id="majorInput" name="major" required>
+          <option value="">请选择组别 / Select group</option>
+          <option value="中意双语版A组">中意双语版A组 / Chinese-Italian Group A</option>
+          <option value="中意双语版B组">中意双语版B组 / Chinese-Italian Group B</option>
+        </select>
       </div>
       <div class="field">
         <label for="nationalityInput">Nationality <span class="req">*</span></label>
